@@ -89,6 +89,7 @@
 ||experts-exchange.com^$all
 ||eyesonshow.com^$all
 ||fanarch.com^$all
+||felinesbuddy.com^$all
 ||fitliferegime.com^$all
 ||flavor365.com^$all
 ||flavoringfood.com^$all
