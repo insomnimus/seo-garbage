@@ -223,6 +223,7 @@
 ||thedrinksproject.com^$all
 ||thefitnessphantom.com^$all
 ||theflexkitchen.com^$all
+||thegamer.com^$all
 ||thegameslayer.com^$all
 ||thehealthyapron.com^$all
 ||thekitchencommunity.org^$all
